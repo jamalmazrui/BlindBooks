@@ -1,10 +1,10 @@
 ---
 title: "Blind Books"
-subtitle: "A Directory of 110 Books Written by Authors Who Are Blind or Have Low Vision"
+subtitle: "A Directory of 114 Books Written by Authors Who Are Blind or Have Low Vision"
 description: "A directory of books written by blind and low-vision authors, with a link to each, its category, formats, and year, and statistics about the collection."
 author: "Jamal Mazrui"
-date: "November 2026"
-version: "v1.3.0"
+date: "December 2026"
+version: "v1.4.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -18,9 +18,11 @@ keywords:
   - screen reader
 ---
 
+Version 1.4.0, December 2026
+
 ## Introduction {#introduction}
 
-This directory lists 110 books written by 63 authors who are blind or have low vision. It is a companion to [Blind Authors][blind-authors], which profiles the people. This page puts the books first, so you can find one by title, category, year, or format.
+This directory lists 114 books written by 66 authors who are blind or have low vision. It is a companion to [Blind Authors][blind-authors], which profiles the people. This page puts the books first, so you can find one by title, category, year, or format.
 
 A book is included when all of the following are true, the same tests Blind Authors uses:
 
@@ -46,15 +48,15 @@ Each book belongs to its author and publisher. This directory's own text is avai
 
 ## By the Numbers {#by-the-numbers}
 
-The directory holds 110 books by 63 authors, an average of 1.7 books per author (median 1). Of these, 44 authors have one book each; the most prolific are listed below.
+The directory holds 114 books by 66 authors, an average of 1.7 books per author (median 1). Of these, 47 authors have one book each; the most prolific are listed below.
 
 ### When the books appeared {#stats-years}
 
-The year of first publication is listed for 89 of the 110 books.
+The year of first publication is listed for 93 of the 114 books.
 
-- The 2000s: 8 books.
-- The 2010s: 42 books.
-- The 2020s: 39 books.
+- The 2000s: 9 books.
+- The 2010s: 44 books.
+- The 2020s: 40 books.
 - Earliest: 2001. Newest: 2026. Median year: 2019.
 - Busiest year: 2019, with 10 books.
 
@@ -62,14 +64,14 @@ The year of first publication is listed for 89 of the 110 books.
 
 Most first; each book has one category.
 
-- [Memoir and personal narrative](#category-memoir-and-personal-narrative): 31
+- [Memoir and personal narrative](#category-memoir-and-personal-narrative): 33
 - [Technology and how-to guides](#category-technology-and-how-to-guides): 22
 - [Fiction](#category-fiction): 15
-- [Science, history, and ideas](#category-science-history-and-ideas): 12
+- [Science, history, and ideas](#category-science-history-and-ideas): 13
 - [History and culture of blindness](#category-history-and-culture-of-blindness): 7
 - [Biography](#category-biography): 5
 - [Disability, rehabilitation, and law](#category-disability-rehabilitation-and-law): 5
-- [Poetry](#category-poetry): 4
+- [Poetry](#category-poetry): 5
 - [Essays and commentary](#category-essays-and-commentary): 4
 - [Music](#category-music): 2
 - [Sports](#category-sports): 2
@@ -77,23 +79,23 @@ Most first; each book has one category.
 
 ### Formats {#stats-formats}
 
-Counted from the Format field, which is filled in for 89 of the 110 books; a book in several formats counts once for each. Most first.
+Counted from the Format field, which is filled in for 93 of the 114 books; a book in several formats counts once for each. Most first.
 
-- Kindle: 50
-- EPUB: 28
+- Kindle: 51
+- EPUB: 29
 - PDF: 23
 - Audiobook: 17
 - Word: 14
-- Braille: 10
 - Print: 11
-- Ebook: 6
+- Braille: 10
+- Ebook: 7
 - MOBI: 4
 - Web page: 3
 - DAISY: 2
 - Kobo: 2
 - Large print: 2
+- NOOK: 2
 - Apple Books: 1
-- NOOK: 1
 
 In all, 17 books have an audio edition, and 10 books have a braille or large-print edition.
 
@@ -102,12 +104,14 @@ In all, 17 books have an audio edition, and 10 books have a braille or large-pri
 Counted by each book's main link.
 
 - Amazon: 65
-- Publisher or author website: 23
+- Publisher or author website: 25
 - National Braille Press: 9
-- Smashwords: 4
 - Audible: 4
+- Smashwords: 4
 - Apple Books: 2
+- Barnes & Noble: 1
 - Bookshare: 1
+- Casa del Libro: 1
 - Gumroad: 1
 - Kobo: 1
 
@@ -117,6 +121,7 @@ Authors with three or more books here, most first.
 
 - [Jamal Mazrui](#by-au-mazrui): 18
 - [Stephen Kuusisto](#by-au-kuusisto): 4
+- [Abbie Johnson Taylor](#by-au-taylor): 4
 - [Peter Altschul](#by-au-altschul): 3
 - [Anthony R. Candela](#by-au-candela): 3
 - [Ann Chiappetta](#by-au-chiappetta): 3
@@ -126,7 +131,6 @@ Authors with three or more books here, most first.
 - [Deborah Kendrick](#by-au-kendrick): 3
 - [Dean Martineau](#by-au-martineau): 3
 - [J. Pinto](#by-au-pinto): 3
-- [Abbie Johnson Taylor](#by-au-taylor): 3
 
 ## 0-9 {#letter-0-9}
 
@@ -162,6 +166,16 @@ An audio tutorial that teaches blind Mac users to record, edit, and produce audi
 - Available from: Publisher or author website
 - Category: [Technology and how-to guides](#category-technology-and-how-to-guides)
 - Format: Audiobook, DAISY
+
+### [Black, Blind, & In Charge: A Story of Visionary Leadership and Overcoming Adversity][book-black-blind-in-charge] {#book-black-blind-in-charge}
+
+A memoir of overcoming disability and racial prejudice to become a state senator, lieutenant governor, and governor of New York.
+
+- Author: [David Paterson][au-paterson]
+- Available from: Publisher or author website
+- Category: [Memoir and personal narrative](#category-memoir-and-personal-narrative)
+- Format: Kindle
+- Year: 2020
 
 ### [Blind Ambition: How to Go from Victim to Visionary][book-blind-ambition] {#book-blind-ambition}
 
@@ -535,6 +549,16 @@ Questions of history, forensics, and archaeology on which the evidence stops jus
 - Category: [Science, history, and ideas](#category-science-history-and-ideas)
 - Format: EPUB, Kindle, PDF
 
+### [The Evolutionary World: How Adaptation Explains Everything from Seashells to Civilization][book-evolutionary-world] {#book-evolutionary-world}
+
+Argues that evolution by adaptation explains not only living things but genomes and languages, economies, and human civilization.
+
+- Author: [Geerat Vermeij][au-vermeij]
+- Available from: Barnes & Noble
+- Category: [Science, history, and ideas](#category-science-history-and-ideas)
+- Format: NOOK
+- Year: 2010
+
 ## F {#letter-f}
 
 ### [Follow Your Dog: A Story of Love and Trust][book-follow-your-dog] {#book-follow-your-dog}
@@ -646,6 +670,16 @@ A memoir of going blind at nineteen and building a life of achievement through e
 - Category: [Memoir and personal narrative](#category-memoir-and-personal-narrative)
 - Format: Audiobook, Kindle, Print
 - Year: 2020
+
+### [How to Build a Better Mousetrap: Recollections and Reflections of a Family Caregiver][book-better-mousetrap] {#book-better-mousetrap}
+
+Poems about finding her husband after his first stroke and caring for him afterward, often with humor, followed by childhood memories.
+
+- Author: [Abbie Johnson Taylor][au-taylor]
+- Available from: Publisher or author website
+- Category: [Poetry](#category-poetry)
+- Format: Ebook
+- Year: 2011
 
 ## I {#letter-i}
 
@@ -837,6 +871,16 @@ A memoir of love and caregiving through her husband's disabling illness.
 - Category: [Memoir and personal narrative](#category-memoir-and-personal-narrative)
 - Format: Kindle
 - Year: 2016
+
+### [My Path Leads to Tibet: The Inspiring Story of the Blind Woman Who Brought Hope to the Children of Tibet][book-my-path-leads-to-tibet] {#book-my-path-leads-to-tibet}
+
+How she founded a school for blind children in Tibet, where they had been shunned and abandoned.
+
+- Author: [Sabriye Tenberken][au-tenberken]
+- Available from: Casa del Libro
+- Category: [Memoir and personal narrative](#category-memoir-and-personal-narrative)
+- Format: EPUB
+- Year: 2003
 
 ### [The Mystery of America: What I Learned and Love About this Country][book-mystery-of-america] {#book-mystery-of-america}
 
@@ -1292,9 +1336,10 @@ Categories in alphabetical order, each with its books ordered by title.
 - [More Than Meets the Eye: What Blindness Brings to Art](#book-more-than-meets-the-eye), Georgina Kleege
 - [There Plant Eyes: A Personal and Cultural History of Blindness](#book-there-plant-eyes), M. Leona Godin
 
-### Memoir and personal narrative (31 books) {#category-memoir-and-personal-narrative}
+### Memoir and personal narrative (33 books) {#category-memoir-and-personal-narrative}
 
 - [Across Two Novembers: A Year in the Life of a Blind Bibliophile](#book-across-two-novembers), David L. Faucheux
+- [Black, Blind, & In Charge: A Story of Visionary Leadership and Overcoming Adversity](#book-black-blind-in-charge), David Paterson
 - [Blind Ambition: How to Go from Victim to Visionary](#book-blind-ambition), Chad E. Foster
 - [The Blind Man of Hoy: A True Story](#book-blind-man-of-hoy), Red Szell
 - [Blind Man's Bluff: A Memoir](#book-blind-mans-bluff), James Tate Hill
@@ -1318,6 +1363,7 @@ Categories in alphabetical order, each with its books ordered by title.
 - [Insight Out: One Blind Woman's View of Her Life](#book-insight-out), Mary Hiland
 - [Mobility Matters: Stepping Out in Faith](#book-mobility-matters), Amy Bovaird
 - [My Ideal Partner: How I Met, Married, and Cared For the Man I Loved Despite Debilitating Odds](#book-my-ideal-partner), Abbie Johnson Taylor
+- [My Path Leads to Tibet: The Inspiring Story of the Blind Woman Who Brought Hope to the Children of Tibet](#book-my-path-leads-to-tibet), Sabriye Tenberken
 - [The Mystery of America: What I Learned and Love About this Country](#book-mystery-of-america), Jalil Mortazavi
 - [Off the Grid: Living Blind Without the Internet](#book-off-the-grid), Robert Kingett
 - [Sites Unseen: Traveling the World Without Sight](#book-sites-unseen), Wendy S. David
@@ -1331,19 +1377,21 @@ Categories in alphabetical order, each with its books ordered by title.
 - [Mastery in Music Genre: Among the Greatest Albums of All Time](#book-mastery-music-genre), Jamal Mazrui
 - [Mastery in Popular Song: Among the Greatest Musicians of All Time](#book-mastery-popular-song), Jamal Mazrui
 
-### Poetry (4 books) {#category-poetry}
+### Poetry (5 books) {#category-poetry}
 
+- [How to Build a Better Mousetrap: Recollections and Reflections of a Family Caregiver](#book-better-mousetrap), Abbie Johnson Taylor
 - [Letters to Borges](#book-letters-to-borges), Stephen Kuusisto
 - [Old Horse, What Is to Be Done?](#book-old-horse), Stephen Kuusisto
 - [Upwelling: Poems](#book-upwelling), Ann Chiappetta
 - [Words of Life: Poems and Essays](#book-words-of-life), Ann Chiappetta
 
-### Science, history, and ideas (12 books) {#category-science-history-and-ideas}
+### Science, history, and ideas (13 books) {#category-science-history-and-ideas}
 
 - [Captivating Numbers: 26 Intriguing Numbers Discovered in Mathematics and Science](#book-captivating-numbers), Jamal Mazrui
 - [Christian Apologetics Through African Eyes](#book-christian-apologetics), Reuben Kigame
 - [The Edges of Maps: Understanding and Managing the Limits of Human Knowledge](#book-edges-of-maps), Jamal Mazrui
 - [Enduring Enigmas: 26 Unresolved Mysteries in World History](#book-enduring-enigmas), Jamal Mazrui
+- [The Evolutionary World: How Adaptation Explains Everything from Seashells to Civilization](#book-evolutionary-world), Geerat Vermeij
 - [Mental Marvels: 26 Remarkable Feats of the Human Mind](#book-mental-marvels), Jamal Mazrui
 - [Mortal Ventures: 26 Daring Demonstrations of Human Capacity](#book-mortal-ventures), Jamal Mazrui
 - [Original Senses: The Wondrous Ways that Life Senses the World](#book-original-senses), Jamal Mazrui
@@ -1416,7 +1464,6 @@ Newest first, each year's books ordered by title; books whose year is not listed
 - [The Braille Encyclopedia: Brief Essays on Altered Sight](#book-braille-encyclopedia), Naomi Cohn
 - [Vision: A Memoir of Blindness and Justice](#book-vision-tatel), David S. Tatel
 - [What Should Not Remain Silent](#book-what-should-not-remain-silent), Anthony R. Candela
-- [Windows Screen Reader Keystroke Compendium: Covering JAWS, NVDA, and Narrator](#book-screen-reader-compendium), Dean Martineau
 - [The Windows Screen Reader Primer: All the Basics and More](#book-windows-primer), David Kingsbury
 
 ### 2023 (3 books) {#year-2023}
@@ -1442,8 +1489,9 @@ Newest first, each year's books ordered by title; books whose year is not listed
 - [There Plant Eyes: A Personal and Cultural History of Blindness](#book-there-plant-eyes), M. Leona Godin
 - [Why Grandma Doesn't Know Me](#book-why-grandma), Abbie Johnson Taylor
 
-### 2020 (3 books) {#year-2020}
+### 2020 (4 books) {#year-2020}
 
+- [Black, Blind, & In Charge: A Story of Visionary Leadership and Overcoming Adversity](#book-black-blind-in-charge), David Paterson
 - [Hello Darkness, My Old Friend: How Daring Dreams and Unyielding Friendship Turned One Man's Blindness Into an Extraordinary Vision for Life](#book-hello-darkness), Sanford D. Greenberg
 - [Old Horse, What Is to Be Done?](#book-old-horse), Stephen Kuusisto
 - [Windows Screen Reader Keystroke Compendium: Covering JAWS, NVDA, and Narrator](#book-screen-reader-compendium), Dean Martineau
@@ -1511,13 +1559,15 @@ Newest first, each year's books ordered by title; books whose year is not listed
 - [Breaking Barriers: Working and Loving While Blind](#book-breaking-barriers), Peter Altschul
 - [Cobwebs](#book-cobwebs), Bobbi LaChance
 
-### 2011 (1 book) {#year-2011}
+### 2011 (2 books) {#year-2011}
 
 - [Blind: A Memoir](#book-blind-a-memoir), Belo Cipriani
+- [How to Build a Better Mousetrap: Recollections and Reflections of a Family Caregiver](#book-better-mousetrap), Abbie Johnson Taylor
 
-### 2010 (2 books) {#year-2010}
+### 2010 (3 books) {#year-2010}
 
 - [C'mon Papa: Dispatches from a Dad in the Dark](#book-cmon-papa), Ryan Knighton
+- [The Evolutionary World: How Adaptation Explains Everything from Seashells to Civilization](#book-evolutionary-world), Geerat Vermeij
 - [Sites Unseen: Traveling the World Without Sight](#book-sites-unseen), Wendy S. David
 
 ### 2009 (1 book) {#year-2009}
@@ -1533,6 +1583,10 @@ Newest first, each year's books ordered by title; books whose year is not listed
 ### 2004 (1 book) {#year-2004}
 
 - [Elizabeth Blackwell: Physician and Health Educator](#book-elizabeth-blackwell), Deborah Kent
+
+### 2003 (1 book) {#year-2003}
+
+- [My Path Leads to Tibet: The Inspiring Story of the Blind Woman Who Brought Hope to the Children of Tibet](#book-my-path-leads-to-tibet), Sabriye Tenberken
 
 ### 2002 (1 book) {#year-2002}
 
@@ -1824,6 +1878,10 @@ Authors in alphabetical order by surname, each with books ordered by title. Each
 
 - [The Demmies: A Novel](#book-the-demmies)
 
+### [David Paterson][au-paterson] (1 book) {#by-au-paterson}
+
+- [Black, Blind, & In Charge: A Story of Visionary Leadership and Overcoming Adversity](#book-black-blind-in-charge)
+
 ### [J. Pinto][au-pinto] (3 books) {#by-au-pinto}
 
 - [Braided Love](#book-braided-love)
@@ -1855,11 +1913,20 @@ Authors in alphabetical order by surname, each with books ordered by title. Each
 
 - [Vision: A Memoir of Blindness and Justice](#book-vision-tatel)
 
-### [Abbie Johnson Taylor][au-taylor] (3 books) {#by-au-taylor}
+### [Abbie Johnson Taylor][au-taylor] (4 books) {#by-au-taylor}
 
+- [How to Build a Better Mousetrap: Recollections and Reflections of a Family Caregiver](#book-better-mousetrap)
 - [Living Vicariously in Wyoming: Stories](#book-living-vicariously)
 - [My Ideal Partner: How I Met, Married, and Cared For the Man I Loved Despite Debilitating Odds](#book-my-ideal-partner)
 - [Why Grandma Doesn't Know Me](#book-why-grandma)
+
+### [Sabriye Tenberken][au-tenberken] (1 book) {#by-au-tenberken}
+
+- [My Path Leads to Tibet: The Inspiring Story of the Blind Woman Who Brought Hope to the Children of Tibet](#book-my-path-leads-to-tibet)
+
+### [Geerat Vermeij][au-vermeij] (1 book) {#by-au-vermeij}
+
+- [The Evolutionary World: How Adaptation Explains Everything from Seashells to Civilization](#book-evolutionary-world)
 
 ### [Erik Weihenmayer][au-weihenmayer] (1 book) {#by-au-weihenmayer}
 
@@ -1871,9 +1938,9 @@ Authors in alphabetical order by surname, each with books ordered by title. Each
 - [The Transcriber](#book-the-transcriber)
 
 [book-31-cool-things]: https://www.nbp.org/ic/nbp/COOL-APPS.html
-[book-recreating-yourself]: https://books.apple.com/us/audiobook/recreating-yourself-recreation-options-for-blind-and/id6779771824
 [book-across-two-novembers]: https://www.amazon.com/ACROSS-TWO-NOVEMBERS-Blind-Bibliophile-ebook/dp/B072MCCFYT
 [book-amadeus-pro-maestro]: https://mosen.org/become-an-amadeus-pro-maestro/
+[book-black-blind-in-charge]: https://governordavidpaterson.com/store
 [book-blind-ambition]: https://www.amazon.com/Blind-Ambition-How-Victim-Visionary/dp/1400222648
 [book-blind-detective]: https://www.amazon.com/dp/B0CYLX69BB
 [book-blind-man-of-hoy]: https://www.amazon.co.uk/Blind-Man-Hoy-Red-Szell/dp/1910124222
@@ -1913,6 +1980,7 @@ Authors in alphabetical order by surname, each with books ordered by title. Each
 [book-edges-of-maps]: https://www.amazon.com/dp/B0G5YJWNWJ
 [book-elizabeth-blackwell]: https://www.amazon.com/gp/product/B00IWA94V6
 [book-enduring-enigmas]: https://www.amazon.com/dp/B0G2WP5YCB
+[book-evolutionary-world]: https://www.barnesandnoble.com/w/evolutionary-world-geerat-j-vermeij/1100355914?type=eBook
 [book-follow-your-dog]: https://www.amazon.com/dp/B076RT2GKP
 [book-freedom-for-the-blind]: https://www.amazon.com/Freedom-Blind-Empowerment-James-Omvig/dp/B0006S8FAI
 [book-get-cracking-chrome]: https://www.techforblind.us/get-cracking-with-chrome-for-windows/
@@ -1924,6 +1992,7 @@ Authors in alphabetical order by surname, each with books ordered by title. Each
 [book-health-care-professionals]: https://www.amazon.com/gp/product/0891283889
 [book-applebutter-hill]: https://www.amazon.com/dp/B00CNG6DDM
 [book-hello-darkness]: https://www.amazon.com/Hello-Darkness-Old-Friend-Extraordinary-ebook/dp/B087TVR7PX
+[book-better-mousetrap]: https://www.iuniverse.com/BookStore/BookDetails/379318-How-to-Build-a-Better-Mousetrap
 [book-insight-out]: https://www.amazon.com/Insight-Out-Blind-Womans-View/dp/1674098235
 [book-ios-access-for-all]: https://www.iosaccessbook.com/
 [book-ios-without-the-eye]: https://mosen.org/iosbundle/
@@ -1943,6 +2012,7 @@ Authors in alphabetical order by surname, each with books ordered by title. Each
 [book-more-than-meets-the-eye]: https://global.oup.com/academic/product/more-than-meets-the-eye-9780190604363
 [book-mortal-ventures]: https://www.amazon.com/dp/B0GYF3BL5V
 [book-my-ideal-partner]: https://www.amazon.com/My-Ideal-Partner-Married-Debilitating-ebook/dp/B01ISO66MA
+[book-my-path-leads-to-tibet]: https://www.casadellibro.com/ebook-my-path-leads-to-tibet/9781628723700/15763549
 [book-mystery-of-america]: https://www.amazon.com/Mystery-America-Learned-About-Country-ebook/dp/B07B6TB66B
 [book-navigating-healthcare]: https://shop.nbp.org/products/navigating-healthcare-when-all-they-can-see-is-that-you-cant
 [book-no-sight-required]: https://nosightrequired.com/
@@ -1955,16 +2025,21 @@ Authors in alphabetical order by surname, each with books ordered by title. Each
 [book-personal-power]: https://michaelfeir.blogspot.com/
 [book-power-of-powerpoint]: https://www.nbp.org/ic/nbp/POWER-POWER.html
 [book-recipes-home-kitchen]: https://www.amazon.com/Recipes-My-Home-Kitchen-MasterChef-ebook/dp/B00AFU62HK
+[book-recreating-yourself]: https://books.apple.com/us/audiobook/recreating-yourself-recreation-options-for-blind-and/id6779771824
 [book-returning-alive]: https://www.amazon.com/dp/B0GYBN7SNC
 [book-riding-elephants]: https://www.amazon.com/dp/B08XPW3LKK
 [book-sites-unseen]: https://www.nbp.org/
 [book-stand-up-or-sit-out]: https://www.dldbooks.com/anthonyrcandela/
 [book-strange-truths]: https://www.amazon.com/dp/B0GYBYZKR3
+[book-taking-video-out]: https://www.routledge.com/Taking-Video-Out-of-the-Game-A-Game-Developers-Guide-to-Total-Blind-Accessibility/Cole/p/book/9781032557397
+[book-taking-video-out-bookshare]: https://www.bookshare.org/browse/book/6784574
 [book-there-plant-eyes]: https://drmlgodin.com/the-book/
 [book-there-plant-eyes-nls]: https://search.nlscatalog.loc.gov/instances/c0eaa653-8dcc-5d02-b19d-e760a3caa4da
 [book-zoom-revisited]: https://hartgenconsultancy.com/timetogozoomrevisited/
 [book-touch-the-top]: https://www.amazon.com/Touch-Top-World-Journey-Farther/dp/0452282942
 [book-the-transcriber]: https://www.amazon.com/Transcriber-Open-Door-Kristen-Witucki/dp/1936846373
+[book-ultimate-gift]: https://www.audible.co.uk/pd/The-Ultimate-Gift-Audiobook/B004EWSSVI
+[book-ultimate-gift-bookshare]: https://www.bookshare.org/browse/book/1058569
 [book-uncanny-creatures]: https://www.amazon.com/dp/B0FPSZ3N1F
 [book-unseen]: https://www.audible.com/pd/Unseen-Audiobook/B0FG8FB1LK
 [book-unsettled-universe]: https://www.amazon.com/dp/B0GXGT4T1P
@@ -1978,6 +2053,7 @@ Authors in alphabetical order by surname, each with books ordered by title. Each
 [book-screen-reader-compendium]: https://shop.nbp.org/products/windows-screen-reader-keystroke-compendium-2024-update
 [book-windows-primer]: https://carroll.org/the-windows-screen-reader-primer-all-the-basics-and-more-third-edition
 [book-winning-teams]: https://hartgenconsultancy.com/teams/
+[book-wisdom-for-winners-3]: https://origin-www.audible.ca/pd/Wisdom-for-Winners-Volume-Three-Audiobook/B0728P3GQ3
 [book-words-of-life]: https://www.amazon.com/Words-Life-Essays-Ann-Chiappetta/dp/1795513845
 [au-altschul]: https://jamalmazrui.github.io/BlindAuthors/#au-altschul
 [au-arndt]: https://jamalmazrui.github.io/BlindAuthors/#au-arndt
@@ -2032,6 +2108,7 @@ Authors in alphabetical order by surname, each with books ordered by title. Each
 [au-nova]: https://jamalmazrui.github.io/BlindAuthors/#au-nova
 [au-omvig]: https://jamalmazrui.github.io/BlindAuthors/#au-omvig
 [au-parsons]: https://jamalmazrui.github.io/BlindAuthors/#au-parsons
+[au-paterson]: https://jamalmazrui.github.io/BlindAuthors/#au-paterson
 [au-pinto]: https://jamalmazrui.github.io/BlindAuthors/#au-pinto
 [au-rowell]: https://jamalmazrui.github.io/BlindAuthors/#au-rowell
 [au-spratt]: https://jamalmazrui.github.io/BlindAuthors/#au-spratt
@@ -2040,13 +2117,10 @@ Authors in alphabetical order by surname, each with books ordered by title. Each
 [au-szell]: https://jamalmazrui.github.io/BlindAuthors/#au-szell
 [au-tatel]: https://jamalmazrui.github.io/BlindAuthors/#au-tatel
 [au-taylor]: https://jamalmazrui.github.io/BlindAuthors/#au-taylor
+[au-tenberken]: https://jamalmazrui.github.io/BlindAuthors/#au-tenberken
+[au-vermeij]: https://jamalmazrui.github.io/BlindAuthors/#au-vermeij
 [au-weihenmayer]: https://jamalmazrui.github.io/BlindAuthors/#au-weihenmayer
 [au-witucki]: https://jamalmazrui.github.io/BlindAuthors/#au-witucki
-[book-taking-video-out]: https://www.routledge.com/Taking-Video-Out-of-the-Game-A-Game-Developers-Guide-to-Total-Blind-Accessibility/Cole/p/book/9781032557397
-[book-taking-video-out-bookshare]: https://www.bookshare.org/browse/book/6784574
-[book-ultimate-gift]: https://www.audible.co.uk/pd/The-Ultimate-Gift-Audiobook/B004EWSSVI
-[book-ultimate-gift-bookshare]: https://www.bookshare.org/browse/book/1058569
-[book-wisdom-for-winners-3]: https://origin-www.audible.ca/pd/Wisdom-for-Winners-Volume-Three-Audiobook/B0728P3GQ3
 [blind-apps]: https://jamalmazrui.github.io/BlindApps/
 [blind-authors]: https://jamalmazrui.github.io/BlindAuthors/
 [blind-creators]: https://jamalmazrui.github.io/BlindCreators/

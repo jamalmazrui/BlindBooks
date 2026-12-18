@@ -1,6 +1,6 @@
-title: Blind Books
-description: A Directory of Books Written by Authors Who Are Blind or Have Low Vision
-author: Jamal Mazrui
+title: "Blind Books"
+description: "A Directory of 114 Books Written by Authors Who Are Blind or Have Low Vision"
+author: "Jamal Mazrui"
 theme: jekyll-theme-cayman
 markdown: kramdown
 kramdown:
